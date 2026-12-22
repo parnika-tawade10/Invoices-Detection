@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+sqlalchemy
+httpx
+python-dotenv
+pypdf
+pytesseract
+pillow
+psycopg2-binary
+reportlab
+pyjwt
